@@ -8,8 +8,7 @@
 ## 【优质课程资源】
 伙伴们可以分享一些优质课程资源，我们会在这个环节跟大家分享
 - **@王子卓-上海-joewang2018** [教程 | Solidity 中 revert(), assert() 和 require() 的使用方法](https://ethfans.org/posts/when-to-use-revert-assert-and-require-in-solidity) 
-- **@费进** [未来世界的运转方式？智能合约的真相]
-（https://m.xiaoyunquegroup.com/#/content/show/5b28f40bfe2d462bdbb3d096）
+- **@费进** [未来世界的运转方式？智能合约的真相]（https://m.xiaoyunquegroup.com/#/content/show/5b28f40bfe2d462bdbb3d096）
 - **@吕其坤** [三式记账法]
 （https://www.jianshu.com/p/746e73c928ba?utm_campaign=haruki&utm_content=note&utm_medium=reader_share&utm_source=weixin）
 
