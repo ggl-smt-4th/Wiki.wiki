@@ -10,5 +10,6 @@
 - **@王子卓-上海-joewang2018** [教程 | Solidity 中 revert(), assert() 和 require() 的使用方法](https://ethfans.org/posts/when-to-use-revert-assert-and-require-in-solidity) 
 
 ## 【课程答疑】
-#### @姜天宠-助教: 
->remix对于不打引号的值会作为int处理，加引号才算bignumber。这里int指js的int，地址明显超范围。类似的输入一个超大int256数也要加引号。当然solidity源代码中是不用加引号的，在remix调用的时候就都加上引号吧，不然有时候会报诡异的错
+#### Q1: @钟晓宏-深圳-HiZhongxh:updateEmployeeAddr(address oldAddr, address newAddr),unexpected token X in json,用两个地址作为参数，就会报上面的错,好像是JS解析错误了，但是不知道为什么？updateEmployeeAddr(address oldAddr, uint none, address newAddr) 这样就可以了.有人知道是怎么回事吗？
+- **@姜天宠-助教: ** remix对于不打引号的值会作为int处理，加引号才算bignumber。这里int指js的int，地址明显超范围。类似的输入一个超大int256数也要加引号。当然solidity源代码中是不用加引号的，在remix调用的时候就都加上引号吧，不然有时候会报诡异的错.
+
