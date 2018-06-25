@@ -1,3 +1,5 @@
+对内容感兴趣的，最后有视频链接
+
 ## Code Style
 
 1. 顶级声明两行间隔，方法一行，stub 申明可省略
@@ -127,4 +129,7 @@ function updateEmployee(address employeeAddress, uint salary) public {
 
     > Windows，先装一个 Ubuntu
 
-2. 测试用例
+2. 本地测试和运行
+
+
+Youtube 视频: https://youtu.be/mlayIsixscw
